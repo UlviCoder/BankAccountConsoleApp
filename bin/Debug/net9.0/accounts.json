@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 1,
+    "Name": "Ulvi",
+    "Password": "20022002",
+    "Role": "Account",
+    "Age": 23,
+    "AccountNumber": "4169738820819640",
+    "Balance": 1000,
+    "TransferLimit": 3000
+  },
+  {
+    "Id": 2,
+    "Name": "Emin",
+    "Password": "20032003",
+    "Role": "Account",
+    "Age": 22,
+    "AccountNumber": "4169738828230672",
+    "Balance": 2000,
+    "TransferLimit": 5000
+  }
+]
